@@ -11,3 +11,4 @@
 ^vignettes/\.quarto$
 ^\.claude$
 ^README\.qmd$
+^REVIEW_pre_1\.0\.md$
